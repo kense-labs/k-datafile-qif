@@ -1,4 +1,4 @@
-namespace core;
+namespace datafile_qif_core;
 
 import std;
 

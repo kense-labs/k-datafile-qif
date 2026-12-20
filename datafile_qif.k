@@ -1,7 +1,7 @@
 namespace datafile_qif;
 
 import std;
-import .internal.core;
+import .internal.datafile_qif_core;
 
 struct QifLedger {
     ok:               bool = false,
@@ -39,7 +39,7 @@ fn parse_transactions(doc: const u8[:]) -> QifLedger {
                 if in_rec { tx += 1; in_rec = false; }
                 last_good = if eol < doc.len { eol + 1 } else { eol };
             } else if tag == 84 { // 'T'
-                let amt, ok = core::parse_signed(doc, pos + 1, eol);
+                let amt, ok = datafile_qif_core::parse_signed(doc, pos + 1, eol);
                 if !ok { return QifLedger { ok: false, rc: 2, tx_count: tx, net_amount: net, last_good_offset: last_good }; }
                 net += amt;
                 in_rec = true;
