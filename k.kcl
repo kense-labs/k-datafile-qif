@@ -1,6 +1,6 @@
 package {
     name = "datafile_qif"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1939 K 账簿交换 (行业与生态 / 专业数据交换)"
