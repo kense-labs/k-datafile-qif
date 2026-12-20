@@ -1,6 +1,6 @@
 # k-datafile-qif
 
-K1939 · 账簿交换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1939 · 账簿交换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Quicken Interchange Format (QIF) 账簿交换解析器，校验 !Type: 账簿头、汇总 T 金额行并检查 ^ 记录终止符，截断时报告最后完成偏移。
 
@@ -11,7 +11,7 @@ Quicken Interchange Format (QIF) 账簿交换解析器，校验 !Type: 账簿头
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import datafile_qif;`：
 
 ```sh
-k add kense-labs/k-datafile-qif --version "^0.1.0"
+k add kense-labs/k-datafile-qif --version "^0.1.1"
 k lock
 k audit
 ```
