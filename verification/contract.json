@@ -1,0 +1,8 @@
+{
+  "scope": "Quicken Interchange Format (QIF) 账簿交换解析器，校验 !Type: 账簿头、汇总 T 金额行并检查 ^ 记录终止符，截断时报告最后完成偏移。",
+  "domain": "合法多笔账簿、缺失 !Type: 头与未终止截断记录共 16 组 QIF 解析验证。",
+  "mutant": [
+    "        return QifLedger { ok: false, rc: 3, tx_count: tx, net_amount: net, last_good_offset: last_good };",
+    "        return QifLedger { ok: true, rc: 0, tx_count: tx, net_amount: net, last_good_offset: last_good };"
+  ]
+}
