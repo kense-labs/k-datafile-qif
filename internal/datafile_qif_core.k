@@ -2,7 +2,7 @@ namespace datafile_qif_core;
 
 import std;
 
-fn parse_signed(s: const u8[:], start: i64, end: i64) -> i64, bool {
+inline fn parse_signed(s: const u8[:], start: i64, end: i64) -> i64, bool {
     var p = start;
     if p >= end { return 0, false; }
     var neg = false;
